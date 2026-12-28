@@ -2,6 +2,8 @@
 
 Sculta is a ~1.7 MB native (~0.8 MB WASM) pure-Rust headless 3D polyhedral modeling engine built so any LLM or coding agent can create, inspect, and export watertight 3D models in milliseconds with minimal token overhead.
 
+> Changing the Sculta source code instead of using it? Start with `CLAUDE.md` in the repository root (not included in the npm package).
+
 ---
 
 ## 1. Connect via MCP (`sculta-mcp`) — Recommended

@@ -28,7 +28,7 @@ Three choices follow from how this repository already works:
 - `icm/` has to be updated when commands, crates or CI change.
 - Work files exist only on the machine that made them. Lasting decisions must be copied into
   `icm/decisions/` or the docs.
-- Tools that read only `AGENTS.md` will not find this guide until that file links to it.
+- `AGENTS.md` carries a one-line pointer to `CLAUDE.md`, so tools that read only that file find this guide.
 
 ## Alternatives
 
